@@ -1,5 +1,5 @@
-mod home;
-pub use home::Home;
+mod chats;
+pub use chats::Chats;
 
 mod navbar;
 pub use navbar::Navbar;
