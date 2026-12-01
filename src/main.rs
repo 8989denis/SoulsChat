@@ -35,11 +35,11 @@ const MAIN_CSS: Asset = asset!("/assets/styling/main.css");
 const TAILWIND_CSS: Asset = asset!("/assets/tailwind.css");
 
 fn main() {
-    dioxus::launch(app);
+    dioxus::launch(App);
 }
 
 #[component]
-fn app() -> Element {
+fn App() -> Element {
     use_init_i18n(|| {
         let system_lang = get_locale()
             .and_then(|l| l.parse().ok())
